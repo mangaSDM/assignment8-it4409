@@ -1,4 +1,8 @@
 require("dotenv").config();
+const dns = require("dns");
+if (process.env.DNS_SERVERS) {
+  dns.setServers(process.env.DNS_SERVERS.split(",").map((s) => s.trim()).filter(Boolean));
+}
 const mongoose = require("mongoose");
 const bcrypt = require("bcryptjs");
 const Permission = require("./models/Permission");
