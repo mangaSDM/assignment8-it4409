@@ -242,7 +242,7 @@
     const { useState, useEffect, useCallback, useRef } = React;
 
     // Tự động chọn API local khi chạy localhost/127.0.0.1; cập nhật PROD_API_BASE khi deploy lên Render
-    const PROD_API_BASE = "https://your-backend.onrender.com/api/v1";
+    const PROD_API_BASE = "https://assignment8-it4409-backend.onrender.com/api/v1";
     const isLocalHost = ["localhost", "127.0.0.1"].includes(window.location.hostname);
     const API_BASE = isLocalHost ? "http://localhost:3001/api/v1" : PROD_API_BASE;
 
